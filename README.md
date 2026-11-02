@@ -1,44 +1,36 @@
 # Hi, I'm Bartosz
 
-Full-stack developer and Senior Customer Solutions Architect based in Poland. I work on backend systems, API integrations, and internal tooling, and I like building things that are practical, well-structured, and actually used.
+Software engineer working in a technical customer-facing role. Since 2018 I've been at GetResponse as a Senior Customer Solutions Architect: debugging API integrations for enterprise customers, designing automations, and building internal tools in Go and React that the team uses every day. Based in Tricity, Poland.
 
-Day to day:
+## What I work with
 
-- Go for backend services and CLI tooling
-- TypeScript across Node.js and React / Next.js
-- PHP / Laravel
-- Java / Spring Boot for service-oriented backends
-- PostgreSQL
-- APIs: designing them, integrating them, and debugging them at 11pm
+- **Regularly:** PHP / Laravel, Go, TypeScript (Node.js, React, Next.js), PostgreSQL
+- **APIs:** designing them, integrating them, and debugging them at 11pm
+- **Currently exploring:** Java / Spring Boot
+
+## At work
+
+- Troubleshoot complex API and integration issues for enterprise customers, from first report to root cause
+- Build and maintain internal tooling (Go backend, React frontend) used across the team
+- Design automation workflows and act as the technical bridge between customers, support, and engineering
 
 ## Projects
 
 ### [bzCommerce](https://github.com/bzelaznicki/bzCommerce)
+eCommerce platform in Go, TypeScript and PostgreSQL. Product variants, nested categories, cart sessions, an admin panel, and a storefront.
 
-A full eCommerce platform in Go, TypeScript and PostgreSQL. Product and variant management, nested categories, cart sessions, admin tooling, and a clean storefront. PrestaShop, reimagined in Go.
+### In progress
 
-### bzSuccess *(in development, private)*
+- **bzSuccess** (Laravel, private): multi-tenant customer success platform. Tenant isolation, subdomain routing and auth go in before any domain modules, so the tenancy rules apply everywhere by default instead of being retrofitted.
+- **bzSupport** (Next.js, PostgreSQL): multi-tenant support ticketing SaaS with LLM-based triage, categorisation and response suggestions.
+- **[bzBuzz](https://github.com/bzelaznicki/bzBuzz)** (Java, Spring Boot): Reddit-style community platform, built to learn the JVM ecosystem.
 
-A multi-tenant customer success platform built with Laravel. Tenant isolation, subdomain routing and auth are going in before the domain modules, so the tenancy rules hold everywhere by default rather than being retrofitted.
+## Background
 
-### bzSupport *(in development)*
+BSc Computer Science (Games Programming), Kingston University London. Certificates: Meta Full Stack Developer, Amazon Junior Software Developer, Boot.dev Backend Developer path.
 
-A multi-tenant support ticketing SaaS built with Next.js and PostgreSQL, with LLM features for triage, response suggestions, and categorisation. Aimed at startups that want smarter support workflows without the enterprise price tag.
-
-### [bzBuzz](https://github.com/bzelaznicki/bzBuzz) *(in development)*
-
-A Reddit-style community and feed platform in Java and Spring Boot. Mostly an excuse to go deep on the JVM ecosystem and service-oriented architecture.
-
-## Certifications
-
-- Meta Full Stack Developer, Coursera Professional Certificate
-- Amazon Junior Software Developer, Coursera Professional Certificate
-- Backend Developer Path on Boot.dev, a project-based curriculum covering Go, HTTP, databases, and system design
-
-## Languages
-
-Polish (native) and English (fluent, grew up in England).
+Polish (native), English (fluent, grew up in England).
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/bartoszzelaznicki/)
+[LinkedIn](https://www.linkedin.com/in/bartoszzelaznicki/) · your@email.com

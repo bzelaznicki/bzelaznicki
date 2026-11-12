@@ -33,4 +33,4 @@ Polish (native), English (fluent, grew up in England).
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/bartoszzelaznicki/) · your@email.com
+[LinkedIn](https://www.linkedin.com/in/bartoszzelaznicki/) 

@@ -22,7 +22,7 @@ eCommerce platform in Go, TypeScript and PostgreSQL. Product variants, nested ca
 ### In progress
 
 - **bzSuccess** (Laravel, private): multi-tenant customer success platform. Tenant isolation, subdomain routing and auth go in before any domain modules, so the tenancy rules apply everywhere by default instead of being retrofitted.
-- **bzSupport** (Next.js, PostgreSQL): multi-tenant support ticketing SaaS with LLM-based triage, categorisation and response suggestions.
+- **bzSupport** (Laravel, private): multi-tenant support ticketing SaaS with LLM-based triage, categorisation and response suggestions.
 - **[bzBuzz](https://github.com/bzelaznicki/bzBuzz)** (Java, Spring Boot): Reddit-style community platform, built to learn the JVM ecosystem.
 
 ## Background

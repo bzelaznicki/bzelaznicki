@@ -17,7 +17,7 @@ Software engineer working in a technical customer-facing role. Since 2018 I've b
 ## Projects
 
 ### [bzCommerce](https://github.com/bzelaznicki/bzCommerce)
-eCommerce platform in Go, TypeScript and PostgreSQL. Product variants, nested categories, cart sessions, an admin panel, and a storefront.
+eCommerce platform in Laravel Go, Inertia and PostgreSQL. Product variants, nested categories, cart sessions, an admin panel, and a storefront.
 
 ### In progress
 
@@ -29,7 +29,7 @@ eCommerce platform in Go, TypeScript and PostgreSQL. Product variants, nested ca
 
 BSc Computer Science (Games Programming), Kingston University London. Certificates: Meta Full Stack Developer, Amazon Junior Software Developer, Boot.dev Backend Developer path.
 
-Polish (native), English (fluent, grew up in England).
+Polish (native), English (fluent).
 
 ## Contact
 
